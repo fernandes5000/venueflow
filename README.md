@@ -66,11 +66,19 @@ pnpm dev
 
 Then open:
 
-- Web app (US English): `http://localhost:4200`
+- Web app: `http://localhost:4200`
 - API: `http://localhost:3000/api`
 - Interactive API docs: `http://localhost:3000/docs`
 
-Angular's development server compiles one locale at a time. Use either localized command when reviewing translated UI:
+The default local environment builds the complete SSR application so locale switching behaves exactly as it does in production. It serves all three locale paths through port `4200`.
+
+For fast English-only authoring with hot reload, use:
+
+```bash
+pnpm dev:watch
+```
+
+Angular's development server compiles one locale at a time. The following focused commands are useful when authoring one translated bundle, but cross-locale navigation requires the default `pnpm dev` environment:
 
 ```bash
 pnpm start:es
@@ -92,7 +100,8 @@ For a deployed SSR hostname, set `NG_ALLOWED_HOSTS` to a comma-separated allowli
 
 | Command | Purpose |
 | --- | --- |
-| `pnpm dev` | Run Angular and NestJS together with labeled output |
+| `pnpm dev` | Build and run the complete multilingual SSR application and API |
+| `pnpm dev:watch` | Run the English source locale and API in watch mode |
 | `pnpm start:es` | Run the Angular application in Spanish |
 | `pnpm start:pt-BR` | Run the Angular application in Brazilian Portuguese |
 | `pnpm build:all` | Produce optimized web SSR and API builds |
