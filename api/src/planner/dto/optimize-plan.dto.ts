@@ -1,7 +1,14 @@
-import { ApiProperty } from '@nestjs/swagger';
-import { ArrayMaxSize, ArrayMinSize, IsArray, IsString } from 'class-validator';
+import { ApiProperty, ApiPropertyOptional } from '@nestjs/swagger';
+import { ArrayMaxSize, ArrayMinSize, IsArray, IsEnum, IsOptional, IsString } from 'class-validator';
+
+import { SUPPORTED_LOCALES, SupportedLocale } from '../../i18n/locale';
 
 export class OptimizePlanDto {
+  @ApiPropertyOptional({ enum: SUPPORTED_LOCALES, default: 'en-US' })
+  @IsOptional()
+  @IsEnum(SUPPORTED_LOCALES)
+  locale?: SupportedLocale;
+
   @ApiProperty({
     type: [String],
     example: ['celebration-lakeside-loop', 'thornton-park-twilight'],

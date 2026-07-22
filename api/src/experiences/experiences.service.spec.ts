@@ -23,6 +23,22 @@ describe('ExperiencesService', () => {
     expect(service.findOne('celebration-lakeside-loop').area).toBe('Celebration');
   });
 
+  it('localizes experience content before applying search', () => {
+    const results = service.findAll({ locale: 'es', search: 'cipreses' });
+
+    expect(results).toHaveLength(1);
+    expect(results[0]).toMatchObject({
+      id: 'winter-park-waterways',
+      title: 'Canales de Winter Park',
+    });
+  });
+
+  it('returns Brazilian Portuguese content for detail requests', () => {
+    expect(service.findOne('wekiva-springs-paddle', 'pt-BR').description).toContain(
+      'vida selvagem nativa',
+    );
+  });
+
   it('rejects unknown ids', () => {
     expect(() => service.findOne('not-real')).toThrow(NotFoundException);
   });
