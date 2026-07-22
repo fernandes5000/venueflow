@@ -1,11 +1,11 @@
 import { HttpClient, HttpParams } from '@angular/common/http';
-import { inject, Injectable, InjectionToken, LOCALE_ID } from '@angular/core';
+import { DOCUMENT, inject, Injectable, InjectionToken, LOCALE_ID } from '@angular/core';
 
 import { Experience, ExperienceCategory } from '../models/experience';
 
 export const API_BASE_URL = new InjectionToken<string>('API_BASE_URL', {
   providedIn: 'root',
-  factory: () => '/api',
+  factory: () => new URL('/api', inject(DOCUMENT).location.href).toString().replace(/\/$/, ''),
 });
 
 @Injectable({ providedIn: 'root' })
