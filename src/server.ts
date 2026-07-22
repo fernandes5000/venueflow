@@ -4,10 +4,11 @@ import {
   isMainModule,
   writeResponseToNodeResponse,
 } from '@angular/ssr/node';
-import express from 'express';
+import express, { type Request } from 'express';
 import { join } from 'node:path';
 
 const browserDistFolder = join(import.meta.dirname, '../browser');
+const apiUrl = process.env['API_URL'] ?? 'http://localhost:3000/api';
 
 const app = express();
 const allowedHosts = (process.env['NG_ALLOWED_HOSTS'] ?? 'localhost,127.0.0.1')
@@ -15,6 +16,62 @@ const allowedHosts = (process.env['NG_ALLOWED_HOSTS'] ?? 'localhost,127.0.0.1')
   .map((host) => host.trim())
   .filter(Boolean);
 const angularApp = new AngularNodeAppEngine({ allowedHosts });
+
+async function readRequestBody(request: Request): Promise<Uint8Array<ArrayBuffer>> {
+  const chunks: Buffer[] = [];
+  for await (const chunk of request) {
+    chunks.push(Buffer.isBuffer(chunk) ? chunk : Buffer.from(chunk));
+  }
+  const buffer = Buffer.concat(chunks);
+  const body = new Uint8Array(buffer.byteLength);
+  body.set(buffer);
+  return body;
+}
+
+/**
+ * Keep browser API requests same-origin while the SSR process uses the internal API address.
+ * This mirrors the reverse-proxy boundary expected from a production ingress.
+ */
+app.use('/api', async (req, res, next) => {
+  try {
+    const baseUrl = new URL(apiUrl.endsWith('/') ? apiUrl : `${apiUrl}/`);
+    const resource = req.originalUrl.replace(/^\/api\/?/, '');
+    const targetUrl = new URL(resource, baseUrl);
+    const headers = new Headers();
+
+    for (const [name, value] of Object.entries(req.headers)) {
+      if (!value || ['connection', 'content-length', 'host'].includes(name)) continue;
+      headers.set(name, Array.isArray(value) ? value.join(', ') : value);
+    }
+    headers.delete('accept-encoding');
+
+    const body = ['GET', 'HEAD'].includes(req.method)
+      ? undefined
+      : await readRequestBody(req);
+    const response = await fetch(targetUrl, {
+      method: req.method,
+      headers,
+      body,
+      signal: AbortSignal.timeout(10_000),
+    });
+
+    res.status(response.status);
+    response.headers.forEach((value, name) => {
+      if (!['connection', 'content-length', 'transfer-encoding'].includes(name)) {
+        res.setHeader(name, value);
+      }
+    });
+
+    if (req.method === 'HEAD') {
+      res.end();
+      return;
+    }
+
+    res.send(Buffer.from(await response.arrayBuffer()));
+  } catch (error) {
+    next(error);
+  }
+});
 
 /**
  * Example Express Rest API endpoints can be defined here.

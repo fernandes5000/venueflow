@@ -3,7 +3,7 @@ import { HttpTestingController, provideHttpClientTesting } from '@angular/common
 import { LOCALE_ID } from '@angular/core';
 import { TestBed } from '@angular/core/testing';
 
-import { ExperienceApiService } from './experience-api.service';
+import { API_BASE_URL, ExperienceApiService } from './experience-api.service';
 
 describe('ExperienceApiService', () => {
   let httpTesting: HttpTestingController;
@@ -16,6 +16,7 @@ describe('ExperienceApiService', () => {
         provideHttpClient(),
         provideHttpClientTesting(),
         { provide: LOCALE_ID, useValue: 'pt' },
+        { provide: API_BASE_URL, useValue: '/api' },
       ],
     });
 

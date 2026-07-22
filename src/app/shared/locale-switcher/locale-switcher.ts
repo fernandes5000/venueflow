@@ -19,7 +19,9 @@ interface LocaleOption {
         i18n-aria-label="@@localeSwitcherAriaLabel"
       >
         @for (locale of locales; track locale.code) {
-          <option [value]="locale.code">{{ locale.label }}</option>
+          <option [value]="locale.code" [selected]="locale.code === activeLocale">
+            {{ locale.label }}
+          </option>
         }
       </select>
     </label>
