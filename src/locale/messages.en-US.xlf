@@ -1,0 +1,1456 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<xliff version="2.0" xmlns="urn:oasis:names:tc:xliff:document:2.0" srcLang="en-US">
+  <file id="ngi18n" original="ng.template">
+    <unit id="skipToContent">
+      <notes>
+        <note category="location">src/app/app.html:1,3</note>
+      </notes>
+      <segment>
+        <source>Skip to content</source>
+      </segment>
+    </unit>
+    <unit id="brandHomeAriaLabel">
+      <notes>
+        <note category="location">src/app/app.html:5</note>
+        <note category="location">src/app/app.html:38</note>
+      </notes>
+      <segment>
+        <source>VenueFlow home</source>
+      </segment>
+    </unit>
+    <unit id="toggleNavigationAriaLabel">
+      <notes>
+        <note category="location">src/app/app.html:13,14</note>
+      </notes>
+      <segment>
+        <source>Toggle navigation</source>
+      </segment>
+    </unit>
+    <unit id="primaryNavigationAriaLabel">
+      <notes>
+        <note category="location">src/app/app.html:22</note>
+      </notes>
+      <segment>
+        <source>Primary navigation</source>
+      </segment>
+    </unit>
+    <unit id="navDiscover">
+      <notes>
+        <note category="location">src/app/app.html:23,24</note>
+      </notes>
+      <segment>
+        <source>Discover</source>
+      </segment>
+    </unit>
+    <unit id="navHowItWorks">
+      <notes>
+        <note category="location">src/app/app.html:24,25</note>
+      </notes>
+      <segment>
+        <source>How it works</source>
+      </segment>
+    </unit>
+    <unit id="navBuildMyDay">
+      <notes>
+        <note category="location">src/app/app.html:26,28</note>
+      </notes>
+      <segment>
+        <source>Build my day <pc id="0" equivStart="START_TAG_SPAN" equivEnd="CLOSE_TAG_SPAN" type="other" dispStart="&lt;span aria-hidden=&quot;true&quot;&gt;" dispEnd="&lt;/span&gt;">↗</pc></source>
+      </segment>
+    </unit>
+    <unit id="footerTagline">
+      <notes>
+        <note category="location">src/app/app.html:42,44</note>
+      </notes>
+      <segment>
+        <source>Less tab-switching. More being there.</source>
+      </segment>
+    </unit>
+    <unit id="footerLocation">
+      <notes>
+        <note category="location">src/app/app.html:45,46</note>
+      </notes>
+      <segment>
+        <source>Central Florida, thoughtfully mapped.</source>
+      </segment>
+    </unit>
+    <unit id="footerStack">
+      <notes>
+        <note category="location">src/app/app.html:46,49</note>
+      </notes>
+      <segment>
+        <source>Portfolio project · Angular SSR + NestJS</source>
+      </segment>
+    </unit>
+    <unit id="experienceCelebrationEyebrow">
+      <notes>
+        <note category="location">src/app/core/data/experience-fallback.ts:10</note>
+      </notes>
+      <segment>
+        <source>Golden hour favorite</source>
+      </segment>
+    </unit>
+    <unit id="experienceCelebrationTitle">
+      <notes>
+        <note category="location">src/app/core/data/experience-fallback.ts:11</note>
+      </notes>
+      <segment>
+        <source>Celebration Lakeside Loop</source>
+      </segment>
+    </unit>
+    <unit id="experienceCelebrationDescription">
+      <notes>
+        <note category="location">src/app/core/data/experience-fallback.ts:12</note>
+      </notes>
+      <segment>
+        <source>A slow, shaded walk through lakeside paths, pocket parks, and local cafés.</source>
+      </segment>
+    </unit>
+    <unit id="experienceCelebrationArea">
+      <notes>
+        <note category="location">src/app/core/data/experience-fallback.ts:14</note>
+      </notes>
+      <segment>
+        <source>Celebration</source>
+      </segment>
+    </unit>
+    <unit id="experienceCelebrationNextSlot">
+      <notes>
+        <note category="location">src/app/core/data/experience-fallback.ts:21</note>
+      </notes>
+      <segment>
+        <source>Anytime</source>
+      </segment>
+    </unit>
+    <unit id="experienceCelebrationOpenUntil">
+      <notes>
+        <note category="location">src/app/core/data/experience-fallback.ts:22</note>
+      </notes>
+      <segment>
+        <source>10:00 PM</source>
+      </segment>
+    </unit>
+    <unit id="tagOutdoors">
+      <notes>
+        <note category="location">src/app/core/data/experience-fallback.ts:24</note>
+      </notes>
+      <segment>
+        <source>Outdoors</source>
+      </segment>
+    </unit>
+    <unit id="tagAccessible">
+      <notes>
+        <note category="location">src/app/core/data/experience-fallback.ts:25</note>
+      </notes>
+      <segment>
+        <source>Accessible</source>
+      </segment>
+    </unit>
+    <unit id="tagSunset">
+      <notes>
+        <note category="location">src/app/core/data/experience-fallback.ts:26</note>
+      </notes>
+      <segment>
+        <source>Sunset</source>
+      </segment>
+    </unit>
+    <unit id="experienceWinterParkEyebrow">
+      <notes>
+        <note category="location">src/app/core/data/experience-fallback.ts:32</note>
+      </notes>
+      <segment>
+        <source>Local classic</source>
+      </segment>
+    </unit>
+    <unit id="experienceWinterParkTitle">
+      <notes>
+        <note category="location">src/app/core/data/experience-fallback.ts:33</note>
+      </notes>
+      <segment>
+        <source>Winter Park Waterways</source>
+      </segment>
+    </unit>
+    <unit id="experienceWinterParkDescription">
+      <notes>
+        <note category="location">src/app/core/data/experience-fallback.ts:34</note>
+      </notes>
+      <segment>
+        <source>Glide past cypress trees, tucked-away homes, and quiet connecting canals.</source>
+      </segment>
+    </unit>
+    <unit id="experienceWinterParkArea">
+      <notes>
+        <note category="location">src/app/core/data/experience-fallback.ts:36</note>
+        <note category="location">src/app/core/data/experience-fallback.ts:78</note>
+      </notes>
+      <segment>
+        <source>Winter Park</source>
+      </segment>
+    </unit>
+    <unit id="experienceWinterParkNextSlot">
+      <notes>
+        <note category="location">src/app/core/data/experience-fallback.ts:43</note>
+      </notes>
+      <segment>
+        <source>11:30 AM</source>
+      </segment>
+    </unit>
+    <unit id="experienceWinterParkOpenUntil">
+      <notes>
+        <note category="location">src/app/core/data/experience-fallback.ts:44</note>
+        <note category="location">src/app/core/data/experience-fallback.ts:86</note>
+      </notes>
+      <segment>
+        <source>4:00 PM</source>
+      </segment>
+    </unit>
+    <unit id="tagBoatTour">
+      <notes>
+        <note category="location">src/app/core/data/experience-fallback.ts:46</note>
+      </notes>
+      <segment>
+        <source>Boat tour</source>
+      </segment>
+    </unit>
+    <unit id="tagScenic">
+      <notes>
+        <note category="location">src/app/core/data/experience-fallback.ts:47</note>
+      </notes>
+      <segment>
+        <source>Scenic</source>
+      </segment>
+    </unit>
+    <unit id="tagFamilies">
+      <notes>
+        <note category="location">src/app/core/data/experience-fallback.ts:48</note>
+      </notes>
+      <segment>
+        <source>Families</source>
+      </segment>
+    </unit>
+    <unit id="experienceMilkDistrictEyebrow">
+      <notes>
+        <note category="location">src/app/core/data/experience-fallback.ts:53</note>
+      </notes>
+      <segment>
+        <source>Tastes like Orlando</source>
+      </segment>
+    </unit>
+    <unit id="experienceMilkDistrictTitle">
+      <notes>
+        <note category="location">src/app/core/data/experience-fallback.ts:54</note>
+      </notes>
+      <segment>
+        <source>Milk District Flavor Trail</source>
+      </segment>
+    </unit>
+    <unit id="experienceMilkDistrictDescription">
+      <notes>
+        <note category="location">src/app/core/data/experience-fallback.ts:55</note>
+      </notes>
+      <segment>
+        <source>A self-guided tasting route through independent kitchens and neighborhood staples.</source>
+      </segment>
+    </unit>
+    <unit id="experienceMilkDistrictArea">
+      <notes>
+        <note category="location">src/app/core/data/experience-fallback.ts:57</note>
+      </notes>
+      <segment>
+        <source>Milk District</source>
+      </segment>
+    </unit>
+    <unit id="experienceMilkDistrictNextSlot">
+      <notes>
+        <note category="location">src/app/core/data/experience-fallback.ts:64</note>
+      </notes>
+      <segment>
+        <source>12:15 PM</source>
+      </segment>
+    </unit>
+    <unit id="experienceMilkDistrictOpenUntil">
+      <notes>
+        <note category="location">src/app/core/data/experience-fallback.ts:65</note>
+      </notes>
+      <segment>
+        <source>9:30 PM</source>
+      </segment>
+    </unit>
+    <unit id="tagLocalFood">
+      <notes>
+        <note category="location">src/app/core/data/experience-fallback.ts:67</note>
+      </notes>
+      <segment>
+        <source>Local food</source>
+      </segment>
+    </unit>
+    <unit id="tagSelfGuided">
+      <notes>
+        <note category="location">src/app/core/data/experience-fallback.ts:68</note>
+      </notes>
+      <segment>
+        <source>Self-guided</source>
+      </segment>
+    </unit>
+    <unit id="tagIndoors">
+      <notes>
+        <note category="location">src/app/core/data/experience-fallback.ts:69</note>
+      </notes>
+      <segment>
+        <source>Indoors</source>
+      </segment>
+    </unit>
+    <unit id="experienceMorseEyebrow">
+      <notes>
+        <note category="location">src/app/core/data/experience-fallback.ts:74</note>
+      </notes>
+      <segment>
+        <source>Quiet culture pick</source>
+      </segment>
+    </unit>
+    <unit id="experienceMorseTitle">
+      <notes>
+        <note category="location">src/app/core/data/experience-fallback.ts:75</note>
+      </notes>
+      <segment>
+        <source>Morse Art &amp; Mornings</source>
+      </segment>
+    </unit>
+    <unit id="experienceMorseDescription">
+      <notes>
+        <note category="location">src/app/core/data/experience-fallback.ts:76</note>
+      </notes>
+      <segment>
+        <source>A focused gallery visit paired with a relaxed Park Avenue coffee stop.</source>
+      </segment>
+    </unit>
+    <unit id="experienceMorseNextSlot">
+      <notes>
+        <note category="location">src/app/core/data/experience-fallback.ts:85</note>
+      </notes>
+      <segment>
+        <source>10:00 AM</source>
+      </segment>
+    </unit>
+    <unit id="tagArt">
+      <notes>
+        <note category="location">src/app/core/data/experience-fallback.ts:88</note>
+      </notes>
+      <segment>
+        <source>Art</source>
+      </segment>
+    </unit>
+    <unit id="tagRainReady">
+      <notes>
+        <note category="location">src/app/core/data/experience-fallback.ts:89</note>
+      </notes>
+      <segment>
+        <source>Rain-ready</source>
+      </segment>
+    </unit>
+    <unit id="tagLowWalking">
+      <notes>
+        <note category="location">src/app/core/data/experience-fallback.ts:90</note>
+      </notes>
+      <segment>
+        <source>Low walking</source>
+      </segment>
+    </unit>
+    <unit id="experienceWekivaEyebrow">
+      <notes>
+        <note category="location">src/app/core/data/experience-fallback.ts:95</note>
+      </notes>
+      <segment>
+        <source>Worth the early start</source>
+      </segment>
+    </unit>
+    <unit id="experienceWekivaTitle">
+      <notes>
+        <note category="location">src/app/core/data/experience-fallback.ts:96</note>
+      </notes>
+      <segment>
+        <source>Wekiva Springs Paddle</source>
+      </segment>
+    </unit>
+    <unit id="experienceWekivaDescription">
+      <notes>
+        <note category="location">src/app/core/data/experience-fallback.ts:97</note>
+      </notes>
+      <segment>
+        <source>Clear water, native wildlife, and a two-hour paddle through protected Florida.</source>
+      </segment>
+    </unit>
+    <unit id="experienceWekivaArea">
+      <notes>
+        <note category="location">src/app/core/data/experience-fallback.ts:99</note>
+      </notes>
+      <segment>
+        <source>Wekiva</source>
+      </segment>
+    </unit>
+    <unit id="experienceWekivaNextSlot">
+      <notes>
+        <note category="location">src/app/core/data/experience-fallback.ts:106</note>
+      </notes>
+      <segment>
+        <source>9:15 AM</source>
+      </segment>
+    </unit>
+    <unit id="experienceWekivaOpenUntil">
+      <notes>
+        <note category="location">src/app/core/data/experience-fallback.ts:107</note>
+      </notes>
+      <segment>
+        <source>6:00 PM</source>
+      </segment>
+    </unit>
+    <unit id="tagPaddling">
+      <notes>
+        <note category="location">src/app/core/data/experience-fallback.ts:109</note>
+      </notes>
+      <segment>
+        <source>Paddling</source>
+      </segment>
+    </unit>
+    <unit id="tagWildlife">
+      <notes>
+        <note category="location">src/app/core/data/experience-fallback.ts:110</note>
+      </notes>
+      <segment>
+        <source>Wildlife</source>
+      </segment>
+    </unit>
+    <unit id="tagActive">
+      <notes>
+        <note category="location">src/app/core/data/experience-fallback.ts:111</note>
+      </notes>
+      <segment>
+        <source>Active</source>
+      </segment>
+    </unit>
+    <unit id="experienceThorntonEyebrow">
+      <notes>
+        <note category="location">src/app/core/data/experience-fallback.ts:116</note>
+      </notes>
+      <segment>
+        <source>After-dark edit</source>
+      </segment>
+    </unit>
+    <unit id="experienceThorntonTitle">
+      <notes>
+        <note category="location">src/app/core/data/experience-fallback.ts:117</note>
+      </notes>
+      <segment>
+        <source>Thornton Park Twilight</source>
+      </segment>
+    </unit>
+    <unit id="experienceThorntonDescription">
+      <notes>
+        <note category="location">src/app/core/data/experience-fallback.ts:118</note>
+      </notes>
+      <segment>
+        <source>Design-forward storefronts, lake views, and an easy dinner stop after sunset.</source>
+      </segment>
+    </unit>
+    <unit id="experienceThorntonArea">
+      <notes>
+        <note category="location">src/app/core/data/experience-fallback.ts:120</note>
+      </notes>
+      <segment>
+        <source>Downtown</source>
+      </segment>
+    </unit>
+    <unit id="experienceThorntonNextSlot">
+      <notes>
+        <note category="location">src/app/core/data/experience-fallback.ts:127</note>
+      </notes>
+      <segment>
+        <source>6:30 PM</source>
+      </segment>
+    </unit>
+    <unit id="experienceThorntonOpenUntil">
+      <notes>
+        <note category="location">src/app/core/data/experience-fallback.ts:128</note>
+      </notes>
+      <segment>
+        <source>11:00 PM</source>
+      </segment>
+    </unit>
+    <unit id="tagEvening">
+      <notes>
+        <note category="location">src/app/core/data/experience-fallback.ts:130</note>
+      </notes>
+      <segment>
+        <source>Evening</source>
+      </segment>
+    </unit>
+    <unit id="tagDining">
+      <notes>
+        <note category="location">src/app/core/data/experience-fallback.ts:131</note>
+      </notes>
+      <segment>
+        <source>Dining</source>
+      </segment>
+    </unit>
+    <unit id="tagWalkable">
+      <notes>
+        <note category="location">src/app/core/data/experience-fallback.ts:132</note>
+      </notes>
+      <segment>
+        <source>Walkable</source>
+      </segment>
+    </unit>
+    <unit id="heroEyebrow">
+      <notes>
+        <note category="location">src/app/pages/discover/discover.page.html:4,5</note>
+      </notes>
+      <segment>
+        <source><pc id="0" equivStart="START_TAG_SPAN" equivEnd="CLOSE_TAG_SPAN" type="other" dispStart="&lt;span&gt;" dispEnd="&lt;/span&gt;"></pc> Orlando, beyond the obvious</source>
+      </segment>
+    </unit>
+    <unit id="heroHeadline">
+      <notes>
+        <note category="location">src/app/pages/discover/discover.page.html:5,6</note>
+      </notes>
+      <segment>
+        <source>Make room for<ph id="0" equiv="LINE_BREAK" type="fmt" disp="&lt;br /&gt;"/><pc id="1" equivStart="START_EMPHASISED_TEXT" equivEnd="CLOSE_EMPHASISED_TEXT" type="fmt" dispStart="&lt;em&gt;" dispEnd="&lt;/em&gt;">the good part.</pc></source>
+      </segment>
+    </unit>
+    <unit id="heroLede">
+      <notes>
+        <note category="location">src/app/pages/discover/discover.page.html:7,9</note>
+      </notes>
+      <segment>
+        <source> A clear, flexible way to turn a long list of possibilities into one really good day. </source>
+      </segment>
+    </unit>
+    <unit id="heroExploreNearby">
+      <notes>
+        <note category="location">src/app/pages/discover/discover.page.html:10,11</note>
+      </notes>
+      <segment>
+        <source>Explore nearby <pc id="0" equivStart="START_TAG_SPAN" equivEnd="CLOSE_TAG_SPAN" type="other" dispStart="&lt;span aria-hidden=&quot;true&quot;&gt;" dispEnd="&lt;/span&gt;">↓</pc></source>
+      </segment>
+    </unit>
+    <unit id="heroSeeHowItWorks">
+      <notes>
+        <note category="location">src/app/pages/discover/discover.page.html:11,13</note>
+      </notes>
+      <segment>
+        <source>See how it works <pc id="0" equivStart="START_TAG_SPAN" equivEnd="CLOSE_TAG_SPAN" type="other" dispStart="&lt;span aria-hidden=&quot;true&quot;&gt;" dispEnd="&lt;/span&gt;">↗</pc></source>
+      </segment>
+    </unit>
+    <unit id="serviceHighlightsAriaLabel">
+      <notes>
+        <note category="location">src/app/pages/discover/discover.page.html:13</note>
+      </notes>
+      <segment>
+        <source>Service highlights</source>
+      </segment>
+    </unit>
+    <unit id="averageRatingLabel">
+      <notes>
+        <note category="location">src/app/pages/discover/discover.page.html:14,15</note>
+      </notes>
+      <segment>
+        <source>average rating</source>
+      </segment>
+    </unit>
+    <unit id="localPicksLabel">
+      <notes>
+        <note category="location">src/app/pages/discover/discover.page.html:15,16</note>
+      </notes>
+      <segment>
+        <source>local picks</source>
+      </segment>
+    </unit>
+    <unit id="sponsoredSpotsLabel">
+      <notes>
+        <note category="location">src/app/pages/discover/discover.page.html:16,18</note>
+      </notes>
+      <segment>
+        <source>sponsored spots</source>
+      </segment>
+    </unit>
+    <unit id="sampleDayAriaLabel">
+      <notes>
+        <note category="location">src/app/pages/discover/discover.page.html:20</note>
+      </notes>
+      <segment>
+        <source>A sample day in Central Florida</source>
+      </segment>
+    </unit>
+    <unit id="sampleStopOne">
+      <notes>
+        <note category="location">src/app/pages/discover/discover.page.html:22,23</note>
+      </notes>
+      <segment>
+        <source><pc id="0" equivStart="START_TAG_STRONG" equivEnd="CLOSE_TAG_STRONG" type="other" dispStart="&lt;strong&gt;" dispEnd="&lt;/strong&gt;">Start slow</pc>Lakefront coffee</source>
+      </segment>
+    </unit>
+    <unit id="sampleStopTwo">
+      <notes>
+        <note category="location">src/app/pages/discover/discover.page.html:23,24</note>
+      </notes>
+      <segment>
+        <source><pc id="0" equivStart="START_TAG_STRONG" equivEnd="CLOSE_TAG_STRONG" type="other" dispStart="&lt;strong&gt;" dispEnd="&lt;/strong&gt;">Go local</pc>Canal boat tour</source>
+      </segment>
+    </unit>
+    <unit id="sampleStopThree">
+      <notes>
+        <note category="location">src/app/pages/discover/discover.page.html:24,25</note>
+      </notes>
+      <segment>
+        <source><pc id="0" equivStart="START_TAG_STRONG" equivEnd="CLOSE_TAG_STRONG" type="other" dispStart="&lt;strong&gt;" dispEnd="&lt;/strong&gt;">Stay awhile</pc>Twilight dinner</source>
+      </segment>
+    </unit>
+    <unit id="heroStamp">
+      <notes>
+        <note category="location">src/app/pages/discover/discover.page.html:25,26</note>
+      </notes>
+      <segment>
+        <source>SUNSHINE<ph id="0" equiv="LINE_BREAK" type="fmt" disp="&lt;br /&gt;"/>STATE OF<ph id="1" equiv="LINE_BREAK" type="fmt" disp="&lt;br /&gt;"/>MIND</source>
+      </segment>
+    </unit>
+    <unit id="sampleDayCaption">
+      <notes>
+        <note category="location">src/app/pages/discover/discover.page.html:26,29</note>
+      </notes>
+      <segment>
+        <source>A well-paced Saturday · 3 stops · 4.2 miles</source>
+      </segment>
+    </unit>
+    <unit id="todayAroundOrlandoAriaLabel">
+      <notes>
+        <note category="location">src/app/pages/discover/discover.page.html:31</note>
+      </notes>
+      <segment>
+        <source>Today around Orlando</source>
+      </segment>
+    </unit>
+    <unit id="todayAroundOrlando">
+      <notes>
+        <note category="location">src/app/pages/discover/discover.page.html:33,34</note>
+      </notes>
+      <segment>
+        <source>Today around Orlando</source>
+      </segment>
+    </unit>
+    <unit id="weatherClear">
+      <notes>
+        <note category="location">src/app/pages/discover/discover.page.html:35,36</note>
+      </notes>
+      <segment>
+        <source><pc id="0" equivStart="START_BOLD_TEXT" equivEnd="CLOSE_BOLD_TEXT" type="fmt" dispStart="&lt;b&gt;" dispEnd="&lt;/b&gt;">78°</pc> Clear after 2 PM</source>
+      </segment>
+    </unit>
+    <unit id="weatherRain">
+      <notes>
+        <note category="location">src/app/pages/discover/discover.page.html:36,37</note>
+      </notes>
+      <segment>
+        <source><pc id="0" equivStart="START_BOLD_TEXT" equivEnd="CLOSE_BOLD_TEXT" type="fmt" dispStart="&lt;b&gt;" dispEnd="&lt;/b&gt;">Low</pc> rain chance</source>
+      </segment>
+    </unit>
+    <unit id="weatherGoldenHour">
+      <notes>
+        <note category="location">src/app/pages/discover/discover.page.html:37,39</note>
+      </notes>
+      <segment>
+        <source><pc id="0" equivStart="START_BOLD_TEXT" equivEnd="CLOSE_BOLD_TEXT" type="fmt" dispStart="&lt;b&gt;" dispEnd="&lt;/b&gt;">6:14 PM</pc> golden hour</source>
+      </segment>
+    </unit>
+    <unit id="demoConditions">
+      <notes>
+        <note category="location">src/app/pages/discover/discover.page.html:39,43</note>
+      </notes>
+      <segment>
+        <source>Demo conditions</source>
+      </segment>
+    </unit>
+    <unit id="discoverEyebrow">
+      <notes>
+        <note category="location">src/app/pages/discover/discover.page.html:47,48</note>
+      </notes>
+      <segment>
+        <source><pc id="0" equivStart="START_TAG_SPAN" equivEnd="CLOSE_TAG_SPAN" type="other" dispStart="&lt;span&gt;" dispEnd="&lt;/span&gt;"></pc> Curated, not crowded</source>
+      </segment>
+    </unit>
+    <unit id="discoverHeadline">
+      <notes>
+        <note category="location">src/app/pages/discover/discover.page.html:48,49</note>
+      </notes>
+      <segment>
+        <source>Worth leaving<ph id="0" equiv="LINE_BREAK" type="fmt" disp="&lt;br /&gt;"/>room for.</source>
+      </segment>
+    </unit>
+    <unit id="discoverIntro">
+      <notes>
+        <note category="location">src/app/pages/discover/discover.page.html:50,53</note>
+      </notes>
+      <segment>
+        <source>Local experiences chosen for quality, character, and how well they fit into a real day.</source>
+      </segment>
+    </unit>
+    <unit id="experienceFiltersAriaLabel">
+      <notes>
+        <note category="location">src/app/pages/discover/discover.page.html:53</note>
+      </notes>
+      <segment>
+        <source>Experience filters</source>
+      </segment>
+    </unit>
+    <unit id="searchExperiencesLabel">
+      <notes>
+        <note category="location">src/app/pages/discover/discover.page.html:55,56</note>
+      </notes>
+      <segment>
+        <source>Search experiences</source>
+      </segment>
+    </unit>
+    <unit id="searchPlaceholder">
+      <notes>
+        <note category="location">src/app/pages/discover/discover.page.html:59,60</note>
+      </notes>
+      <segment>
+        <source>Search an area or mood</source>
+      </segment>
+    </unit>
+    <unit id="filterByCategoryAriaLabel">
+      <notes>
+        <note category="location">src/app/pages/discover/discover.page.html:65</note>
+      </notes>
+      <segment>
+        <source>Filter by category</source>
+      </segment>
+    </unit>
+    <unit id="sortLabel">
+      <notes>
+        <note category="location">src/app/pages/discover/discover.page.html:76,77</note>
+      </notes>
+      <segment>
+        <source>Sort</source>
+      </segment>
+    </unit>
+    <unit id="sortRecommended">
+      <notes>
+        <note category="location">src/app/pages/discover/discover.page.html:78,79</note>
+      </notes>
+      <segment>
+        <source>Recommended</source>
+      </segment>
+    </unit>
+    <unit id="sortHighestRated">
+      <notes>
+        <note category="location">src/app/pages/discover/discover.page.html:79,80</note>
+      </notes>
+      <segment>
+        <source>Highest rated</source>
+      </segment>
+    </unit>
+    <unit id="sortPriceLow">
+      <notes>
+        <note category="location">src/app/pages/discover/discover.page.html:80,81</note>
+      </notes>
+      <segment>
+        <source>Price: low first</source>
+      </segment>
+    </unit>
+    <unit id="previewModeNote">
+      <notes>
+        <note category="location">src/app/pages/discover/discover.page.html:86,89</note>
+      </notes>
+      <segment>
+        <source><pc id="0" equivStart="START_TAG_SPAN" equivEnd="CLOSE_TAG_SPAN" type="other" dispStart="&lt;span aria-hidden=&quot;true&quot;&gt;" dispEnd="&lt;/span&gt;">○</pc> Preview mode — start the API for live demo responses.</source>
+      </segment>
+    </unit>
+    <unit id="balancedDayUpdate">
+      <notes>
+        <note category="location">src/app/pages/discover/discover.page.html:93,96</note>
+      </notes>
+      <segment>
+        <source>Updated for a balanced day</source>
+      </segment>
+    </unit>
+    <unit id="loadingExperiencesAriaLabel">
+      <notes>
+        <note category="location">src/app/pages/discover/discover.page.html:97</note>
+      </notes>
+      <segment>
+        <source>Loading experiences</source>
+      </segment>
+    </unit>
+    <unit id="editorsPick">
+      <notes>
+        <note category="location">src/app/pages/discover/discover.page.html:115,116</note>
+      </notes>
+      <segment>
+        <source>Editor’s pick</source>
+      </segment>
+    </unit>
+    <unit id="experienceDetailsLink">
+      <notes>
+        <note category="location">src/app/pages/discover/discover.page.html:130,131</note>
+      </notes>
+      <segment>
+        <source>Details <pc id="0" equivStart="START_TAG_SPAN" equivEnd="CLOSE_TAG_SPAN" type="other" dispStart="&lt;span aria-hidden=&quot;true&quot;&gt;" dispEnd="&lt;/span&gt;">↗</pc></source>
+      </segment>
+    </unit>
+    <unit id="emptyStateHeadline">
+      <notes>
+        <note category="location">src/app/pages/discover/discover.page.html:147,148</note>
+      </notes>
+      <segment>
+        <source>Nothing forced. Nothing filler.</source>
+      </segment>
+    </unit>
+    <unit id="emptyStateDescription">
+      <notes>
+        <note category="location">src/app/pages/discover/discover.page.html:148,149</note>
+      </notes>
+      <segment>
+        <source>Try a wider search or another category to see more considered picks.</source>
+      </segment>
+    </unit>
+    <unit id="resetFilters">
+      <notes>
+        <note category="location">src/app/pages/discover/discover.page.html:149,150</note>
+      </notes>
+      <segment>
+        <source>Reset filters</source>
+      </segment>
+    </unit>
+    <unit id="yourDayPlannerAriaLabel">
+      <notes>
+        <note category="location">src/app/pages/discover/discover.page.html:156</note>
+      </notes>
+      <segment>
+        <source>Your day planner</source>
+      </segment>
+    </unit>
+    <unit id="yourDayLabel">
+      <notes>
+        <note category="location">src/app/pages/discover/discover.page.html:158</note>
+      </notes>
+      <segment>
+        <source>Your day</source>
+      </segment>
+    </unit>
+    <unit id="clearPlan">
+      <notes>
+        <note category="location">src/app/pages/discover/discover.page.html:160,162</note>
+      </notes>
+      <segment>
+        <source>Clear</source>
+      </segment>
+    </unit>
+    <unit id="planTime">
+      <notes>
+        <note category="location">src/app/pages/discover/discover.page.html:175</note>
+      </notes>
+      <segment>
+        <source>Time</source>
+      </segment>
+    </unit>
+    <unit id="planWalking">
+      <notes>
+        <note category="location">src/app/pages/discover/discover.page.html:176</note>
+      </notes>
+      <segment>
+        <source>Walking</source>
+      </segment>
+    </unit>
+    <unit id="walkingMiles">
+      <notes>
+        <note category="location">src/app/pages/discover/discover.page.html:176,177</note>
+      </notes>
+      <segment>
+        <source><ph id="0" equiv="INTERPOLATION" disp="{{ planner.summary().walkingMiles }}"/> mi</source>
+      </segment>
+    </unit>
+    <unit id="planEstimatedTotal">
+      <notes>
+        <note category="location">src/app/pages/discover/discover.page.html:177</note>
+      </notes>
+      <segment>
+        <source>Est. total</source>
+      </segment>
+    </unit>
+    <unit id="optimizeRoute">
+      <notes>
+        <note category="location">src/app/pages/discover/discover.page.html:179,180</note>
+      </notes>
+      <segment>
+        <source>Optimize my route <pc id="0" equivStart="START_TAG_SPAN" equivEnd="CLOSE_TAG_SPAN" type="other" dispStart="&lt;span aria-hidden=&quot;true&quot;&gt;" dispEnd="&lt;/span&gt;">↗</pc></source>
+      </segment>
+    </unit>
+    <unit id="plannerHint">
+      <notes>
+        <note category="location">src/app/pages/discover/discover.page.html:180,182</note>
+      </notes>
+      <segment>
+        <source>Grouped by area to reduce backtracking.</source>
+      </segment>
+    </unit>
+    <unit id="plannerEmptyDescription">
+      <notes>
+        <note category="location">src/app/pages/discover/discover.page.html:184,187</note>
+      </notes>
+      <segment>
+        <source>Add a few places and we’ll shape them into a day that actually flows.</source>
+      </segment>
+    </unit>
+    <unit id="howEyebrow">
+      <notes>
+        <note category="location">src/app/pages/discover/discover.page.html:195,196</note>
+      </notes>
+      <segment>
+        <source><pc id="0" equivStart="START_TAG_SPAN" equivEnd="CLOSE_TAG_SPAN" type="other" dispStart="&lt;span&gt;" dispEnd="&lt;/span&gt;"></pc> Built for real days</source>
+      </segment>
+    </unit>
+    <unit id="howHeadline">
+      <notes>
+        <note category="location">src/app/pages/discover/discover.page.html:196,197</note>
+      </notes>
+      <segment>
+        <source>Good plans know<ph id="0" equiv="LINE_BREAK" type="fmt" disp="&lt;br /&gt;"/>when to stop.</source>
+      </segment>
+    </unit>
+    <unit id="howIntro">
+      <notes>
+        <note category="location">src/app/pages/discover/discover.page.html:197,199</note>
+      </notes>
+      <segment>
+        <source>VenueFlow balances time, distance, budget, and pace without scheduling every minute.</source>
+      </segment>
+    </unit>
+    <unit id="howStepOneTitle">
+      <notes>
+        <note category="location">src/app/pages/discover/discover.page.html:200</note>
+      </notes>
+      <segment>
+        <source>Choose the feeling</source>
+      </segment>
+    </unit>
+    <unit id="howStepOneDescription">
+      <notes>
+        <note category="location">src/app/pages/discover/discover.page.html:200,201</note>
+      </notes>
+      <segment>
+        <source>Search by neighborhood, category, or simply what sounds good.</source>
+      </segment>
+    </unit>
+    <unit id="howStepTwoTitle">
+      <notes>
+        <note category="location">src/app/pages/discover/discover.page.html:201</note>
+      </notes>
+      <segment>
+        <source>Build lightly</source>
+      </segment>
+    </unit>
+    <unit id="howStepTwoDescription">
+      <notes>
+        <note category="location">src/app/pages/discover/discover.page.html:201,202</note>
+      </notes>
+      <segment>
+        <source>Add a handful of experiences and see the real time and walking load.</source>
+      </segment>
+    </unit>
+    <unit id="howStepThreeTitle">
+      <notes>
+        <note category="location">src/app/pages/discover/discover.page.html:202</note>
+      </notes>
+      <segment>
+        <source>Let it flow</source>
+      </segment>
+    </unit>
+    <unit id="howStepThreeDescription">
+      <notes>
+        <note category="location">src/app/pages/discover/discover.page.html:202,205</note>
+      </notes>
+      <segment>
+        <source>Group nearby stops, keep breathing room, and change your mind anytime.</source>
+      </segment>
+    </unit>
+    <unit id="testimonialQuote">
+      <notes>
+        <note category="location">src/app/pages/discover/discover.page.html:211,212</note>
+      </notes>
+      <segment>
+        <source>It felt less like an itinerary<ph id="0" equiv="LINE_BREAK" type="fmt" disp="&lt;br /&gt;"/>and more like a really good recommendation.</source>
+      </segment>
+    </unit>
+    <unit id="testimonialAttribution">
+      <notes>
+        <note category="location">src/app/pages/discover/discover.page.html:212,215</note>
+      </notes>
+      <segment>
+        <source>— A weekend well spent</source>
+      </segment>
+    </unit>
+    <unit id="mobileYourDay">
+      <notes>
+        <note category="location">src/app/pages/discover/discover.page.html:226</note>
+      </notes>
+      <segment>
+        <source>Your day</source>
+      </segment>
+    </unit>
+    <unit id="categoryAll">
+      <notes>
+        <note category="location">src/app/pages/discover/discover.page.ts:27</note>
+      </notes>
+      <segment>
+        <source>All</source>
+      </segment>
+    </unit>
+    <unit id="categoryNature">
+      <notes>
+        <note category="location">src/app/pages/discover/discover.page.ts:28</note>
+        <note category="location">src/app/pages/experience-detail/experience-detail.page.ts:35</note>
+      </notes>
+      <segment>
+        <source>Nature</source>
+      </segment>
+    </unit>
+    <unit id="categoryCulture">
+      <notes>
+        <note category="location">src/app/pages/discover/discover.page.ts:29</note>
+        <note category="location">src/app/pages/experience-detail/experience-detail.page.ts:36</note>
+      </notes>
+      <segment>
+        <source>Culture</source>
+      </segment>
+    </unit>
+    <unit id="categoryFood">
+      <notes>
+        <note category="location">src/app/pages/discover/discover.page.ts:30</note>
+        <note category="location">src/app/pages/experience-detail/experience-detail.page.ts:37</note>
+      </notes>
+      <segment>
+        <source>Food</source>
+      </segment>
+    </unit>
+    <unit id="categoryAdventure">
+      <notes>
+        <note category="location">src/app/pages/discover/discover.page.ts:31</note>
+        <note category="location">src/app/pages/experience-detail/experience-detail.page.ts:38</note>
+      </notes>
+      <segment>
+        <source>Adventure</source>
+      </segment>
+    </unit>
+    <unit id="crowdCalm">
+      <notes>
+        <note category="location">src/app/pages/discover/discover.page.ts:34</note>
+        <note category="location">src/app/pages/experience-detail/experience-detail.page.ts:41</note>
+      </notes>
+      <segment>
+        <source>Calm</source>
+      </segment>
+    </unit>
+    <unit id="crowdModerate">
+      <notes>
+        <note category="location">src/app/pages/discover/discover.page.ts:35</note>
+        <note category="location">src/app/pages/experience-detail/experience-detail.page.ts:42</note>
+      </notes>
+      <segment>
+        <source>Moderate</source>
+      </segment>
+    </unit>
+    <unit id="crowdPopular">
+      <notes>
+        <note category="location">src/app/pages/discover/discover.page.ts:36</note>
+        <note category="location">src/app/pages/experience-detail/experience-detail.page.ts:43</note>
+      </notes>
+      <segment>
+        <source>Popular</source>
+      </segment>
+    </unit>
+    <unit id="metaTitle">
+      <notes>
+        <note category="location">src/app/pages/discover/discover.page.ts:50</note>
+      </notes>
+      <segment>
+        <source>VenueFlow — Make the most of Orlando</source>
+      </segment>
+    </unit>
+    <unit id="metaDescription">
+      <notes>
+        <note category="location">src/app/pages/discover/discover.page.ts:53</note>
+      </notes>
+      <segment>
+        <source>A fast, thoughtful planner for unforgettable Central Florida experiences.</source>
+      </segment>
+    </unit>
+    <unit id="noticeExperienceRemoved">
+      <notes>
+        <note category="location">src/app/pages/discover/discover.page.ts:71</note>
+      </notes>
+      <segment>
+        <source><ph id="0" equiv="experienceTitle" disp="title"/> removed from your day.</source>
+      </segment>
+    </unit>
+    <unit id="noticeExperienceAdded">
+      <notes>
+        <note category="location">src/app/pages/discover/discover.page.ts:72</note>
+      </notes>
+      <segment>
+        <source><ph id="0" equiv="experienceTitle" disp="title"/> added to your day.</source>
+      </segment>
+    </unit>
+    <unit id="noticeRouteOptimized">
+      <notes>
+        <note category="location">src/app/pages/discover/discover.page.ts:78</note>
+      </notes>
+      <segment>
+        <source>Your route is now grouped by area.</source>
+      </segment>
+    </unit>
+    <unit id="durationMinutesOnly">
+      <notes>
+        <note category="location">src/app/pages/discover/discover.page.ts:88</note>
+      </notes>
+      <segment>
+        <source><ph id="0" equiv="minutes" disp="remaining"/> min</source>
+      </segment>
+    </unit>
+    <unit id="durationHoursOnly">
+      <notes>
+        <note category="location">src/app/pages/discover/discover.page.ts:89</note>
+      </notes>
+      <segment>
+        <source><ph id="0" equiv="hours" disp="hours"/> hr</source>
+      </segment>
+    </unit>
+    <unit id="durationHoursAndMinutes">
+      <notes>
+        <note category="location">src/app/pages/discover/discover.page.ts:90</note>
+      </notes>
+      <segment>
+        <source><ph id="0" equiv="hours" disp="hours"/> hr <ph id="1" equiv="minutes" disp="remaining"/> min</source>
+      </segment>
+    </unit>
+    <unit id="priceFree">
+      <notes>
+        <note category="location">src/app/pages/discover/discover.page.ts:102</note>
+        <note category="location">src/app/pages/experience-detail/experience-detail.page.ts:87</note>
+      </notes>
+      <segment>
+        <source>Free</source>
+      </segment>
+    </unit>
+    <unit id="pricePerGuest">
+      <notes>
+        <note category="location">src/app/pages/discover/discover.page.ts:104</note>
+      </notes>
+      <segment>
+        <source><ph id="0" equiv="price" disp="formattedPrice"/> / guest</source>
+      </segment>
+    </unit>
+    <unit id="resultCountOne">
+      <notes>
+        <note category="location">src/app/pages/discover/discover.page.ts:113</note>
+      </notes>
+      <segment>
+        <source>1 considered pick</source>
+      </segment>
+    </unit>
+    <unit id="resultCountMany">
+      <notes>
+        <note category="location">src/app/pages/discover/discover.page.ts:114</note>
+      </notes>
+      <segment>
+        <source><ph id="0" equiv="count" disp="count"/> considered picks</source>
+      </segment>
+    </unit>
+    <unit id="plannerChoiceOne">
+      <notes>
+        <note category="location">src/app/pages/discover/discover.page.ts:118</note>
+      </notes>
+      <segment>
+        <source>1 good choice</source>
+      </segment>
+    </unit>
+    <unit id="plannerChoiceMany">
+      <notes>
+        <note category="location">src/app/pages/discover/discover.page.ts:120</note>
+      </notes>
+      <segment>
+        <source><ph id="0" equiv="count" disp="count"/> good choices</source>
+      </segment>
+    </unit>
+    <unit id="plannerEmptyTitle">
+      <notes>
+        <note category="location">src/app/pages/discover/discover.page.ts:121</note>
+      </notes>
+      <segment>
+        <source>A little breathing room</source>
+      </segment>
+    </unit>
+    <unit id="selectionAdded">
+      <notes>
+        <note category="location">src/app/pages/discover/discover.page.ts:126</note>
+      </notes>
+      <segment>
+        <source>Added</source>
+      </segment>
+    </unit>
+    <unit id="selectionAdd">
+      <notes>
+        <note category="location">src/app/pages/discover/discover.page.ts:127</note>
+      </notes>
+      <segment>
+        <source>Add to day</source>
+      </segment>
+    </unit>
+    <unit id="viewExperienceLabel">
+      <notes>
+        <note category="location">src/app/pages/discover/discover.page.ts:131</note>
+      </notes>
+      <segment>
+        <source>View <ph id="0" equiv="experienceTitle" disp="title"/></source>
+      </segment>
+    </unit>
+    <unit id="ratingAriaLabel">
+      <notes>
+        <note category="location">src/app/pages/discover/discover.page.ts:135</note>
+      </notes>
+      <segment>
+        <source>Rated <ph id="0" equiv="rating" disp="rating"/> out of 5</source>
+      </segment>
+    </unit>
+    <unit id="removeExperienceLabel">
+      <notes>
+        <note category="location">src/app/pages/discover/discover.page.ts:139</note>
+      </notes>
+      <segment>
+        <source>Remove <ph id="0" equiv="experienceTitle" disp="title"/></source>
+      </segment>
+    </unit>
+    <unit id="mobilePlannerClose">
+      <notes>
+        <note category="location">src/app/pages/discover/discover.page.ts:144</note>
+      </notes>
+      <segment>
+        <source>Close</source>
+      </segment>
+    </unit>
+    <unit id="mobilePlannerView">
+      <notes>
+        <note category="location">src/app/pages/discover/discover.page.ts:145</note>
+      </notes>
+      <segment>
+        <source>View</source>
+      </segment>
+    </unit>
+    <unit id="backToAllPicks">
+      <notes>
+        <note category="location">src/app/pages/experience-detail/experience-detail.page.html:4,5</note>
+      </notes>
+      <segment>
+        <source><pc id="0" equivStart="START_TAG_SPAN" equivEnd="CLOSE_TAG_SPAN" type="other" dispStart="&lt;span aria-hidden=&quot;true&quot;&gt;" dispEnd="&lt;/span&gt;">←</pc> Back to all picks</source>
+      </segment>
+    </unit>
+    <unit id="detailAllow">
+      <notes>
+        <note category="location">src/app/pages/experience-detail/experience-detail.page.html:25</note>
+      </notes>
+      <segment>
+        <source>Allow</source>
+      </segment>
+    </unit>
+    <unit id="detailWalking">
+      <notes>
+        <note category="location">src/app/pages/experience-detail/experience-detail.page.html:26</note>
+      </notes>
+      <segment>
+        <source>Walking</source>
+      </segment>
+    </unit>
+    <unit id="detailNextOpening">
+      <notes>
+        <note category="location">src/app/pages/experience-detail/experience-detail.page.html:27</note>
+      </notes>
+      <segment>
+        <source>Next opening</source>
+      </segment>
+    </unit>
+    <unit id="detailOpenUntil">
+      <notes>
+        <note category="location">src/app/pages/experience-detail/experience-detail.page.html:28</note>
+      </notes>
+      <segment>
+        <source>Open until</source>
+      </segment>
+    </unit>
+    <unit id="detailWhyEyebrow">
+      <notes>
+        <note category="location">src/app/pages/experience-detail/experience-detail.page.html:31,32</note>
+      </notes>
+      <segment>
+        <source><pc id="0" equivStart="START_TAG_SPAN" equivEnd="CLOSE_TAG_SPAN" type="other" dispStart="&lt;span&gt;" dispEnd="&lt;/span&gt;"></pc> Why it made the cut</source>
+      </segment>
+    </unit>
+    <unit id="detailStoryHeadline">
+      <notes>
+        <note category="location">src/app/pages/experience-detail/experience-detail.page.html:32,33</note>
+      </notes>
+      <segment>
+        <source>A place with its own pace.</source>
+      </segment>
+    </unit>
+    <unit id="detailStoryFirstParagraph">
+      <notes>
+        <note category="location">src/app/pages/experience-detail/experience-detail.page.html:33,34</note>
+      </notes>
+      <segment>
+        <source><ph id="0" equiv="INTERPOLATION" disp="{{ item.description }}"/> This pick works especially well when you want something memorable without turning the day into a race.</source>
+      </segment>
+    </unit>
+    <unit id="detailStorySecondParagraph">
+      <notes>
+        <note category="location">src/app/pages/experience-detail/experience-detail.page.html:34,36</note>
+      </notes>
+      <segment>
+        <source>VenueFlow leaves enough margin for the unexpected: an extra coffee, a longer conversation, or the view that keeps you there.</source>
+      </segment>
+    </unit>
+    <unit id="planThisExperience">
+      <notes>
+        <note category="location">src/app/pages/experience-detail/experience-detail.page.html:41,42</note>
+      </notes>
+      <segment>
+        <source>Plan this experience</source>
+      </segment>
+    </unit>
+    <unit id="detailArea">
+      <notes>
+        <note category="location">src/app/pages/experience-detail/experience-detail.page.html:44</note>
+      </notes>
+      <segment>
+        <source>Area</source>
+      </segment>
+    </unit>
+    <unit id="detailCrowdLevel">
+      <notes>
+        <note category="location">src/app/pages/experience-detail/experience-detail.page.html:45</note>
+      </notes>
+      <segment>
+        <source>Crowd level</source>
+      </segment>
+    </unit>
+    <unit id="detailBestNextSlot">
+      <notes>
+        <note category="location">src/app/pages/experience-detail/experience-detail.page.html:46</note>
+      </notes>
+      <segment>
+        <source>Best next slot</source>
+      </segment>
+    </unit>
+    <unit id="viewYourDay">
+      <notes>
+        <note category="location">src/app/pages/experience-detail/experience-detail.page.html:54,55</note>
+      </notes>
+      <segment>
+        <source>View your day <pc id="0" equivStart="START_TAG_SPAN" equivEnd="CLOSE_TAG_SPAN" type="other" dispStart="&lt;span aria-hidden=&quot;true&quot;&gt;" dispEnd="&lt;/span&gt;">↗</pc></source>
+      </segment>
+    </unit>
+    <unit id="portfolioBookingDisclaimer">
+      <notes>
+        <note category="location">src/app/pages/experience-detail/experience-detail.page.html:55,58</note>
+      </notes>
+      <segment>
+        <source>This is a portfolio demo. No real booking is made.</source>
+      </segment>
+    </unit>
+    <unit id="detailDurationMinutes">
+      <notes>
+        <note category="location">src/app/pages/experience-detail/experience-detail.page.ts:63</note>
+      </notes>
+      <segment>
+        <source><ph id="0" equiv="minutes" disp="remaining"/> min</source>
+      </segment>
+    </unit>
+    <unit id="detailDurationHours">
+      <notes>
+        <note category="location">src/app/pages/experience-detail/experience-detail.page.ts:64</note>
+      </notes>
+      <segment>
+        <source><ph id="0" equiv="hours" disp="hours"/> hr</source>
+      </segment>
+    </unit>
+    <unit id="detailDurationHoursMinutes">
+      <notes>
+        <note category="location">src/app/pages/experience-detail/experience-detail.page.ts:65</note>
+      </notes>
+      <segment>
+        <source><ph id="0" equiv="hours" disp="hours"/> hr <ph id="1" equiv="minutes" disp="remaining"/> min</source>
+      </segment>
+    </unit>
+    <unit id="thoughtfulReviewsOne">
+      <notes>
+        <note category="location">src/app/pages/experience-detail/experience-detail.page.ts:97</note>
+      </notes>
+      <segment>
+        <source>1 thoughtful review</source>
+      </segment>
+    </unit>
+    <unit id="thoughtfulReviewsMany">
+      <notes>
+        <note category="location">src/app/pages/experience-detail/experience-detail.page.ts:98</note>
+      </notes>
+      <segment>
+        <source><ph id="0" equiv="count" disp="count"/> thoughtful reviews</source>
+      </segment>
+    </unit>
+    <unit id="noReservationNeeded">
+      <notes>
+        <note category="location">src/app/pages/experience-detail/experience-detail.page.ts:103</note>
+      </notes>
+      <segment>
+        <source>No reservation needed</source>
+      </segment>
+    </unit>
+    <unit id="perGuest">
+      <notes>
+        <note category="location">src/app/pages/experience-detail/experience-detail.page.ts:104</note>
+      </notes>
+      <segment>
+        <source>per guest</source>
+      </segment>
+    </unit>
+    <unit id="detailAddedToDay">
+      <notes>
+        <note category="location">src/app/pages/experience-detail/experience-detail.page.ts:109</note>
+      </notes>
+      <segment>
+        <source>✓ Added to your day</source>
+      </segment>
+    </unit>
+    <unit id="detailAddToDay">
+      <notes>
+        <note category="location">src/app/pages/experience-detail/experience-detail.page.ts:110</note>
+      </notes>
+      <segment>
+        <source>+ Add to your day</source>
+      </segment>
+    </unit>
+    <unit id="localeSwitcherLabel">
+      <notes>
+        <note category="location">src/app/shared/locale-switcher/locale-switcher.ts:13,14</note>
+      </notes>
+      <segment>
+        <source>Language</source>
+      </segment>
+    </unit>
+    <unit id="localeSwitcherAriaLabel">
+      <notes>
+        <note category="location">src/app/shared/locale-switcher/locale-switcher.ts:18,19</note>
+      </notes>
+      <segment>
+        <source>Select language</source>
+      </segment>
+    </unit>
+  </file>
+</xliff>

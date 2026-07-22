@@ -1,42 +1,42 @@
 <section class="hero-section">
   <div class="shell hero-grid">
     <div class="hero-copy">
-      <p class="eyebrow"><span></span> Orlando, beyond the obvious</p>
-      <h1>Make room for<br /><em>the good part.</em></h1>
-      <p class="hero-lede">
+      <p class="eyebrow" i18n="@@heroEyebrow"><span></span> Orlando, beyond the obvious</p>
+      <h1 i18n="@@heroHeadline">Make room for<br /><em>the good part.</em></h1>
+      <p class="hero-lede" i18n="@@heroLede">
         A clear, flexible way to turn a long list of possibilities into one really good day.
       </p>
       <div class="hero-actions">
-        <a class="button button-primary" href="#discover">Explore nearby <span aria-hidden="true">↓</span></a>
-        <a class="text-link" href="#how-it-works">See how it works <span aria-hidden="true">↗</span></a>
+        <a class="button button-primary" href="#discover" i18n="@@heroExploreNearby">Explore nearby <span aria-hidden="true">↓</span></a>
+        <a class="text-link" href="#how-it-works" i18n="@@heroSeeHowItWorks">See how it works <span aria-hidden="true">↗</span></a>
       </div>
-      <div class="trust-row" aria-label="Service highlights">
-        <div><strong>4.9</strong><span>average rating</span></div>
-        <div><strong>30+</strong><span>local picks</span></div>
-        <div><strong>0</strong><span>sponsored spots</span></div>
+      <div class="trust-row" aria-label="Service highlights" i18n-aria-label="@@serviceHighlightsAriaLabel">
+        <div><strong>4.9</strong><span i18n="@@averageRatingLabel">average rating</span></div>
+        <div><strong>30+</strong><span i18n="@@localPicksLabel">local picks</span></div>
+        <div><strong>0</strong><span i18n="@@sponsoredSpotsLabel">sponsored spots</span></div>
       </div>
     </div>
 
-    <div class="hero-visual" aria-label="A sample day in Central Florida">
+    <div class="hero-visual" aria-label="A sample day in Central Florida" i18n-aria-label="@@sampleDayAriaLabel">
       <div class="sun-orbit" aria-hidden="true"><span></span></div>
-      <div class="map-note note-one"><span>01</span><p><strong>Start slow</strong>Lakefront coffee</p></div>
-      <div class="map-note note-two"><span>02</span><p><strong>Go local</strong>Canal boat tour</p></div>
-      <div class="map-note note-three"><span>03</span><p><strong>Stay awhile</strong>Twilight dinner</p></div>
-      <div class="hero-stamp" aria-hidden="true">SUNSHINE<br />STATE OF<br />MIND</div>
-      <p class="visual-caption">A well-paced Saturday · 3 stops · 4.2 miles</p>
+      <div class="map-note note-one"><span>01</span><p i18n="@@sampleStopOne"><strong>Start slow</strong>Lakefront coffee</p></div>
+      <div class="map-note note-two"><span>02</span><p i18n="@@sampleStopTwo"><strong>Go local</strong>Canal boat tour</p></div>
+      <div class="map-note note-three"><span>03</span><p i18n="@@sampleStopThree"><strong>Stay awhile</strong>Twilight dinner</p></div>
+      <div class="hero-stamp" aria-hidden="true" i18n="@@heroStamp">SUNSHINE<br />STATE OF<br />MIND</div>
+      <p class="visual-caption" i18n="@@sampleDayCaption">A well-paced Saturday · 3 stops · 4.2 miles</p>
     </div>
   </div>
 </section>
 
-<section class="pulse-bar" aria-label="Today around Orlando">
+<section class="pulse-bar" aria-label="Today around Orlando" i18n-aria-label="@@todayAroundOrlandoAriaLabel">
   <div class="shell pulse-inner">
-    <p><span class="live-dot"></span><strong>Today around Orlando</strong></p>
+    <p><span class="live-dot"></span><strong i18n="@@todayAroundOrlando">Today around Orlando</strong></p>
     <div class="pulse-items">
-      <span><b>78°</b> Clear after 2 PM</span>
-      <span><b>Low</b> rain chance</span>
-      <span><b>6:14 PM</b> golden hour</span>
+      <span i18n="@@weatherClear"><b>78°</b> Clear after 2 PM</span>
+      <span i18n="@@weatherRain"><b>Low</b> rain chance</span>
+      <span i18n="@@weatherGoldenHour"><b>6:14 PM</b> golden hour</span>
     </div>
-    <span class="pulse-updated">Demo conditions</span>
+    <span class="pulse-updated" i18n="@@demoConditions">Demo conditions</span>
   </div>
 </section>
 
@@ -44,56 +44,57 @@
   <div class="shell">
     <div class="section-heading">
       <div>
-        <p class="eyebrow"><span></span> Curated, not crowded</p>
-        <h2>Worth leaving<br />room for.</h2>
+        <p class="eyebrow" i18n="@@discoverEyebrow"><span></span> Curated, not crowded</p>
+        <h2 i18n="@@discoverHeadline">Worth leaving<br />room for.</h2>
       </div>
-      <p>Local experiences chosen for quality, character, and how well they fit into a real day.</p>
+      <p i18n="@@discoverIntro">Local experiences chosen for quality, character, and how well they fit into a real day.</p>
     </div>
 
-    <div class="filter-bar" aria-label="Experience filters">
+    <div class="filter-bar" aria-label="Experience filters" i18n-aria-label="@@experienceFiltersAriaLabel">
       <label class="search-field">
-        <span class="sr-only">Search experiences</span>
+        <span class="sr-only" i18n="@@searchExperiencesLabel">Search experiences</span>
         <span aria-hidden="true">⌕</span>
         <input
           type="search"
           placeholder="Search an area or mood"
+          i18n-placeholder="@@searchPlaceholder"
           [value]="planner.query()"
           (input)="updateQuery($event)"
         />
       </label>
-      <div class="category-list" aria-label="Filter by category">
+      <div class="category-list" aria-label="Filter by category" i18n-aria-label="@@filterByCategoryAriaLabel">
         @for (category of categories; track category) {
           <button
             type="button"
             [class.is-active]="planner.category() === category"
             [attr.aria-pressed]="planner.category() === category"
             (click)="planner.category.set(category)"
-          >{{ category }}</button>
+          >{{ categoryLabel(category) }}</button>
         }
       </div>
       <label class="sort-field">
-        <span>Sort</span>
+        <span i18n="@@sortLabel">Sort</span>
         <select [value]="planner.sort()" (change)="updateSort($event)">
-          <option value="recommended">Recommended</option>
-          <option value="rating">Highest rated</option>
-          <option value="price-low">Price: low first</option>
+          <option value="recommended" i18n="@@sortRecommended">Recommended</option>
+          <option value="rating" i18n="@@sortHighestRated">Highest rated</option>
+          <option value="price-low" i18n="@@sortPriceLow">Price: low first</option>
         </select>
       </label>
     </div>
 
     @if (planner.usingFallback()) {
-      <p class="fallback-note"><span aria-hidden="true">○</span> Preview mode — start the API for live demo responses.</p>
+      <p class="fallback-note" i18n="@@previewModeNote"><span aria-hidden="true">○</span> Preview mode — start the API for live demo responses.</p>
     }
 
     <div class="experience-layout">
       <div>
         <div class="result-meta">
-          <p><strong>{{ planner.filteredExperiences().length }}</strong> considered picks</p>
-          <span>Updated for a balanced day</span>
+          <p>{{ resultLabel(planner.filteredExperiences().length) }}</p>
+          <span i18n="@@balancedDayUpdate">Updated for a balanced day</span>
         </div>
 
         @if (planner.loading() && planner.experiences().length === 0) {
-          <div class="card-grid" aria-label="Loading experiences" aria-busy="true">
+          <div class="card-grid" aria-label="Loading experiences" i18n-aria-label="@@loadingExperiencesAriaLabel" aria-busy="true">
             @for (item of [1, 2, 3, 4]; track item) {
               <div class="experience-card skeleton-card"><span></span><span></span><span></span></div>
             }
@@ -106,27 +107,27 @@
                   class="card-art"
                   [class]="'card-art art-' + experience.category.toLowerCase()"
                   [routerLink]="['/experience', experience.id]"
-                  [attr.aria-label]="'View ' + experience.title"
+                  [attr.aria-label]="viewLabel(experience.title)"
                 >
                   <span class="art-index">0{{ index + 1 }}</span>
-                  <span class="art-label">{{ experience.category }} / {{ experience.area }}</span>
+                  <span class="art-label">{{ categoryLabel(experience.category) }} / {{ experience.area }}</span>
                   <span class="art-shape" aria-hidden="true"></span>
-                  @if (experience.featured) { <span class="editor-pick">Editor’s pick</span> }
+                  @if (experience.featured) { <span class="editor-pick" i18n="@@editorsPick">Editor’s pick</span> }
                 </a>
                 <div class="card-body">
                   <div class="card-topline">
                     <p>{{ experience.eyebrow }}</p>
-                    <span aria-label="Rated {{ experience.rating }} out of 5">★ {{ experience.rating }}</span>
+                    <span [attr.aria-label]="ratingLabel(experience.rating)">★ {{ experience.rating }}</span>
                   </div>
                   <h3><a [routerLink]="['/experience', experience.id]">{{ experience.title }}</a></h3>
                   <p class="card-description">{{ experience.description }}</p>
                   <div class="card-facts">
                     <span>{{ formatDuration(experience.durationMinutes) }}</span>
-                    <span>{{ experience.price === 0 ? 'Free' : '$' + experience.price + ' / guest' }}</span>
-                    <span>{{ experience.crowdLevel }}</span>
+                    <span>{{ priceLabel(experience.price) }}</span>
+                    <span>{{ crowdLabel(experience.crowdLevel) }}</span>
                   </div>
                   <div class="card-actions">
-                    <a class="details-link" [routerLink]="['/experience', experience.id]">Details <span aria-hidden="true">↗</span></a>
+                    <a class="details-link" [routerLink]="['/experience', experience.id]" i18n="@@experienceDetailsLink">Details <span aria-hidden="true">↗</span></a>
                     <button
                       type="button"
                       class="add-button"
@@ -135,7 +136,7 @@
                       (click)="toggleExperience(experience.id, experience.title)"
                     >
                       <span aria-hidden="true">{{ planner.isSelected(experience.id) ? '✓' : '+' }}</span>
-                      {{ planner.isSelected(experience.id) ? 'Added' : 'Add to day' }}
+                      {{ selectionLabel(experience.id) }}
                     </button>
                   </div>
                 </div>
@@ -143,20 +144,20 @@
             } @empty {
               <div class="empty-state">
                 <span aria-hidden="true">○</span>
-                <h3>Nothing forced. Nothing filler.</h3>
-                <p>Try a wider search or another category to see more considered picks.</p>
-                <button type="button" (click)="planner.query.set(''); planner.category.set('All')">Reset filters</button>
+                <h3 i18n="@@emptyStateHeadline">Nothing forced. Nothing filler.</h3>
+                <p i18n="@@emptyStateDescription">Try a wider search or another category to see more considered picks.</p>
+                <button type="button" (click)="planner.query.set(''); planner.category.set('All')" i18n="@@resetFilters">Reset filters</button>
               </div>
             }
           </div>
         }
       </div>
 
-      <aside id="planner" class="planner-card" [class.is-open]="plannerOpen()" aria-label="Your day planner">
+      <aside id="planner" class="planner-card" [class.is-open]="plannerOpen()" aria-label="Your day planner" i18n-aria-label="@@yourDayPlannerAriaLabel">
         <div class="planner-heading">
-          <div><p>Your day</p><h3>{{ planner.summary().count ? planner.summary().count + ' good choices' : 'A little breathing room' }}</h3></div>
+          <div><p i18n="@@yourDayLabel">Your day</p><h3>{{ choiceLabel(planner.summary().count) }}</h3></div>
           @if (planner.summary().count) {
-            <button type="button" (click)="planner.clear()">Clear</button>
+            <button type="button" (click)="planner.clear()" i18n="@@clearPlan">Clear</button>
           }
         </div>
 
@@ -166,21 +167,21 @@
               <li>
                 <span class="plan-number">{{ index + 1 }}</span>
                 <div><strong>{{ experience.title }}</strong><small>{{ experience.area }} · {{ experience.nextSlot }}</small></div>
-                <button type="button" [attr.aria-label]="'Remove ' + experience.title" (click)="planner.remove(experience.id)">×</button>
+                <button type="button" [attr.aria-label]="removeLabel(experience.title)" (click)="planner.remove(experience.id)">×</button>
               </li>
             }
           </ol>
           <div class="plan-summary">
-            <div><span>Time</span><strong>{{ formatDuration(planner.summary().durationMinutes) }}</strong></div>
-            <div><span>Walking</span><strong>{{ planner.summary().walkingMiles }} mi</strong></div>
-            <div><span>Est. total</span><strong>${{ planner.summary().totalPrice }}</strong></div>
+            <div><span i18n="@@planTime">Time</span><strong>{{ formatDuration(planner.summary().durationMinutes) }}</strong></div>
+            <div><span i18n="@@planWalking">Walking</span><strong i18n="@@walkingMiles">{{ planner.summary().walkingMiles }} mi</strong></div>
+            <div><span i18n="@@planEstimatedTotal">Est. total</span><strong>{{ formatCurrency(planner.summary().totalPrice) }}</strong></div>
           </div>
-          <button class="button button-primary planner-action" type="button" (click)="optimizeDay()">Optimize my route <span aria-hidden="true">↗</span></button>
-          <p class="planner-hint">Grouped by area to reduce backtracking.</p>
+          <button class="button button-primary planner-action" type="button" (click)="optimizeDay()" i18n="@@optimizeRoute">Optimize my route <span aria-hidden="true">↗</span></button>
+          <p class="planner-hint" i18n="@@plannerHint">Grouped by area to reduce backtracking.</p>
         } @else {
           <div class="plan-empty">
             <div class="mini-map" aria-hidden="true"><i></i><i></i><i></i></div>
-            <p>Add a few places and we’ll shape them into a day that actually flows.</p>
+            <p i18n="@@plannerEmptyDescription">Add a few places and we’ll shape them into a day that actually flows.</p>
           </div>
         }
       </aside>
@@ -191,14 +192,14 @@
 <section id="how-it-works" class="how-section">
   <div class="shell how-grid">
     <div class="how-intro">
-      <p class="eyebrow eyebrow-light"><span></span> Built for real days</p>
-      <h2>Good plans know<br />when to stop.</h2>
-      <p>VenueFlow balances time, distance, budget, and pace without scheduling every minute.</p>
+      <p class="eyebrow eyebrow-light" i18n="@@howEyebrow"><span></span> Built for real days</p>
+      <h2 i18n="@@howHeadline">Good plans know<br />when to stop.</h2>
+      <p i18n="@@howIntro">VenueFlow balances time, distance, budget, and pace without scheduling every minute.</p>
     </div>
     <ol class="how-steps">
-      <li><span>01</span><div><h3>Choose the feeling</h3><p>Search by neighborhood, category, or simply what sounds good.</p></div></li>
-      <li><span>02</span><div><h3>Build lightly</h3><p>Add a handful of experiences and see the real time and walking load.</p></div></li>
-      <li><span>03</span><div><h3>Let it flow</h3><p>Group nearby stops, keep breathing room, and change your mind anytime.</p></div></li>
+      <li><span>01</span><div><h3 i18n="@@howStepOneTitle">Choose the feeling</h3><p i18n="@@howStepOneDescription">Search by neighborhood, category, or simply what sounds good.</p></div></li>
+      <li><span>02</span><div><h3 i18n="@@howStepTwoTitle">Build lightly</h3><p i18n="@@howStepTwoDescription">Add a handful of experiences and see the real time and walking load.</p></div></li>
+      <li><span>03</span><div><h3 i18n="@@howStepThreeTitle">Let it flow</h3><p i18n="@@howStepThreeDescription">Group nearby stops, keep breathing room, and change your mind anytime.</p></div></li>
     </ol>
   </div>
 </section>
@@ -207,8 +208,8 @@
   <section class="quote-section">
     <div class="shell quote-inner">
       <span class="quote-mark" aria-hidden="true">“</span>
-      <blockquote>It felt less like an itinerary<br />and more like a really good recommendation.</blockquote>
-      <p>— A weekend well spent</p>
+      <blockquote i18n="@@testimonialQuote">It felt less like an itinerary<br />and more like a really good recommendation.</blockquote>
+      <p i18n="@@testimonialAttribution">— A weekend well spent</p>
     </div>
   </section>
 } @placeholder {
@@ -222,7 +223,7 @@
   (click)="togglePlanner()"
   [attr.aria-expanded]="plannerOpen()"
 >
-  <span>Your day</span><strong>{{ planner.summary().count }}</strong><span>{{ plannerOpen() ? 'Close' : 'View' }} ↑</span>
+  <span i18n="@@mobileYourDay">Your day</span><strong>{{ planner.summary().count }}</strong><span>{{ mobilePlannerAction() }} ↑</span>
 </button>
 
 <p class="sr-only" role="status" aria-live="polite">{{ notice() }}</p>

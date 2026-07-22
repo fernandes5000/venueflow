@@ -157,6 +157,32 @@ img {
   border-color: currentColor;
 }
 
+app-locale-switcher {
+  display: block;
+}
+
+.locale-switcher {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  color: var(--ink-soft);
+}
+
+.locale-switcher > span[aria-hidden='true'] {
+  color: var(--coral-dark);
+  font-size: 0.9rem;
+}
+
+.locale-switcher select {
+  min-width: 58px;
+  padding: 7px 18px 7px 4px;
+  color: inherit;
+  background: transparent;
+  border: 0;
+  cursor: pointer;
+  font: inherit;
+}
+
 .nav-cta {
   display: inline-flex;
   align-items: center;
@@ -1551,6 +1577,7 @@ img {
   }
   .primary-nav.is-open { display: grid; gap: 10px; }
   .primary-nav a { padding: 12px; }
+  .locale-switcher { padding: 5px 12px; }
   .hero-grid { grid-template-columns: 1fr; }
   .hero-copy { padding: 70px 0 52px; }
   .hero-copy h1 { font-size: clamp(3.6rem, 16vw, 5.2rem); }

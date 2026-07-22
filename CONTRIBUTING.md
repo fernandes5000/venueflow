@@ -57,3 +57,15 @@ Do not bypass a failing check. If a test is intentionally changed, document why 
 - Treat accessibility, loading, empty, error, and degraded states as part of the feature.
 - Update tests and architecture records when behavior or a significant technical decision changes.
 - Never commit credentials, local environment files, generated output, dependency directories, or local caches.
+
+## Translation workflow
+
+US English is the source locale. User-facing template text and TypeScript messages require stable custom IDs so catalog changes remain reviewable.
+
+1. Mark new source messages with Angular `i18n` metadata or `$localize`.
+2. Run `pnpm extract:i18n` to refresh `messages.en-US.xlf`.
+3. Add both target translations to `scripts/sync-i18n.mjs` using the extracted ID.
+4. Run `pnpm sync:i18n`; it rejects missing, stale, or misordered placeholders.
+5. Run `pnpm build:i18n` to compile US English, Spanish, and Brazilian Portuguese SSR artifacts.
+
+Do not edit generated target catalogs directly. Keeping translation intent in one reviewed map makes source-message drift and placeholder changes visible in the feature diff.

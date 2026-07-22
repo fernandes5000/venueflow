@@ -3,7 +3,9 @@ import { Controller, Get, Param, Query, UseInterceptors } from '@nestjs/common';
 import { ApiNotFoundResponse, ApiOkResponse, ApiTags } from '@nestjs/swagger';
 
 import { ListExperiencesQuery } from './dto/list-experiences.query';
+import { ExperienceLocaleQuery } from './dto/experience-locale.query';
 import { ExperiencesService } from './experiences.service';
+import { normalizeLocale } from '../i18n/locale';
 
 @ApiTags('experiences')
 @Controller('experiences')
@@ -21,7 +23,7 @@ export class ExperiencesController {
   @Get(':id')
   @ApiOkResponse({ description: 'One curated experience.' })
   @ApiNotFoundResponse({ description: 'No experience exists for this id.' })
-  findOne(@Param('id') id: string) {
-    return this.experiences.findOne(id);
+  findOne(@Param('id') id: string, @Query() query: ExperienceLocaleQuery) {
+    return this.experiences.findOne(id, normalizeLocale(query.locale));
   }
 }
