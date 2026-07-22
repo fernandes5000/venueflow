@@ -8,7 +8,7 @@ export class PlannerService {
   constructor(private readonly experiences: ExperiencesService) {}
 
   optimize(input: OptimizePlanDto) {
-    const orderedStops = [...this.experiences.findMany(input.experienceIds)].sort((left, right) =>
+    const orderedStops = [...this.experiences.findMany(input.experienceIds, input.locale)].sort((left, right) =>
       left.area.localeCompare(right.area),
     );
 

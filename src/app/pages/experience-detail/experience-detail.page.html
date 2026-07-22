@@ -1,16 +1,16 @@
 @if (experience(); as item) {
   <section class="detail-hero" [class]="'detail-hero detail-' + item.category.toLowerCase()">
     <div class="shell">
-      <a class="back-link" routerLink="/" fragment="discover"><span aria-hidden="true">←</span> Back to all picks</a>
+      <a class="back-link" routerLink="/" fragment="discover" i18n="@@backToAllPicks"><span aria-hidden="true">←</span> Back to all picks</a>
       <div class="detail-hero-grid">
         <div>
           <p class="eyebrow"><span></span> {{ item.eyebrow }}</p>
           <h1>{{ item.title }}</h1>
           <p class="detail-lede">{{ item.description }}</p>
-          <div class="detail-rating"><strong>★ {{ item.rating }}</strong><span>{{ item.reviewCount }} thoughtful reviews</span></div>
+          <div class="detail-rating"><strong>★ {{ item.rating }}</strong><span>{{ reviewLabel(item.reviewCount) }}</span></div>
         </div>
         <div class="detail-art" aria-hidden="true">
-          <span>{{ item.category }}</span>
+          <span>{{ categoryLabel(item.category) }}</span>
           <i></i><i></i><i></i>
           <strong>{{ item.area }}</strong>
         </div>
@@ -22,37 +22,37 @@
     <div class="shell detail-grid">
       <div>
         <div class="detail-facts">
-          <div><span>Allow</span><strong>{{ durationLabel() }}</strong></div>
-          <div><span>Walking</span><strong>{{ item.walkingMiles }} miles</strong></div>
-          <div><span>Next opening</span><strong>{{ item.nextSlot }}</strong></div>
-          <div><span>Open until</span><strong>{{ item.openUntil }}</strong></div>
+          <div><span i18n="@@detailAllow">Allow</span><strong>{{ durationLabel() }}</strong></div>
+          <div><span i18n="@@detailWalking">Walking</span><strong>{{ walkingLabel(item.walkingMiles) }}</strong></div>
+          <div><span i18n="@@detailNextOpening">Next opening</span><strong>{{ item.nextSlot }}</strong></div>
+          <div><span i18n="@@detailOpenUntil">Open until</span><strong>{{ item.openUntil }}</strong></div>
         </div>
         <article class="detail-story">
-          <p class="eyebrow"><span></span> Why it made the cut</p>
-          <h2>A place with its own pace.</h2>
-          <p>{{ item.description }} This pick works especially well when you want something memorable without turning the day into a race.</p>
-          <p>VenueFlow leaves enough margin for the unexpected: an extra coffee, a longer conversation, or the view that keeps you there.</p>
+          <p class="eyebrow" i18n="@@detailWhyEyebrow"><span></span> Why it made the cut</p>
+          <h2 i18n="@@detailStoryHeadline">A place with its own pace.</h2>
+          <p i18n="@@detailStoryFirstParagraph">{{ item.description }} This pick works especially well when you want something memorable without turning the day into a race.</p>
+          <p i18n="@@detailStorySecondParagraph">VenueFlow leaves enough margin for the unexpected: an extra coffee, a longer conversation, or the view that keeps you there.</p>
           <div class="tag-row">
             @for (tag of item.tags; track tag) { <span>{{ tag }}</span> }
           </div>
         </article>
       </div>
       <aside class="booking-card">
-        <p>Plan this experience</p>
-        <div class="booking-price"><strong>{{ item.price === 0 ? 'Free' : '$' + item.price }}</strong><span>{{ item.price === 0 ? 'No reservation needed' : 'per guest' }}</span></div>
+        <p i18n="@@planThisExperience">Plan this experience</p>
+        <div class="booking-price"><strong>{{ priceLabel(item.price) }}</strong><span>{{ priceQualifier(item.price) }}</span></div>
         <dl>
-          <div><dt>Area</dt><dd>{{ item.area }}</dd></div>
-          <div><dt>Crowd level</dt><dd>{{ item.crowdLevel }}</dd></div>
-          <div><dt>Best next slot</dt><dd>{{ item.nextSlot }}</dd></div>
+          <div><dt i18n="@@detailArea">Area</dt><dd>{{ item.area }}</dd></div>
+          <div><dt i18n="@@detailCrowdLevel">Crowd level</dt><dd>{{ crowdLabel(item.crowdLevel) }}</dd></div>
+          <div><dt i18n="@@detailBestNextSlot">Best next slot</dt><dd>{{ item.nextSlot }}</dd></div>
         </dl>
         <button
           class="button button-primary planner-action"
           type="button"
           [class.is-added]="planner.isSelected(item.id)"
           (click)="planner.toggleSelection(item.id)"
-        >{{ planner.isSelected(item.id) ? '✓ Added to your day' : '+ Add to your day' }}</button>
-        <a routerLink="/" fragment="planner">View your day <span aria-hidden="true">↗</span></a>
-        <small>This is a portfolio demo. No real booking is made.</small>
+        >{{ selectionLabel(item.id) }}</button>
+        <a routerLink="/" fragment="planner" i18n="@@viewYourDay">View your day <span aria-hidden="true">↗</span></a>
+        <small i18n="@@portfolioBookingDisclaimer">This is a portfolio demo. No real booking is made.</small>
       </aside>
     </div>
   </section>
