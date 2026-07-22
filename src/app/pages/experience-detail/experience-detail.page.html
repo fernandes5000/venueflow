@@ -1,0 +1,63 @@
+@if (experience(); as item) {
+  <section class="detail-hero" [class]="'detail-hero detail-' + item.category.toLowerCase()">
+    <div class="shell">
+      <a class="back-link" routerLink="/" fragment="discover"><span aria-hidden="true">←</span> Back to all picks</a>
+      <div class="detail-hero-grid">
+        <div>
+          <p class="eyebrow"><span></span> {{ item.eyebrow }}</p>
+          <h1>{{ item.title }}</h1>
+          <p class="detail-lede">{{ item.description }}</p>
+          <div class="detail-rating"><strong>★ {{ item.rating }}</strong><span>{{ item.reviewCount }} thoughtful reviews</span></div>
+        </div>
+        <div class="detail-art" aria-hidden="true">
+          <span>{{ item.category }}</span>
+          <i></i><i></i><i></i>
+          <strong>{{ item.area }}</strong>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="detail-content">
+    <div class="shell detail-grid">
+      <div>
+        <div class="detail-facts">
+          <div><span>Allow</span><strong>{{ durationLabel() }}</strong></div>
+          <div><span>Walking</span><strong>{{ item.walkingMiles }} miles</strong></div>
+          <div><span>Next opening</span><strong>{{ item.nextSlot }}</strong></div>
+          <div><span>Open until</span><strong>{{ item.openUntil }}</strong></div>
+        </div>
+        <article class="detail-story">
+          <p class="eyebrow"><span></span> Why it made the cut</p>
+          <h2>A place with its own pace.</h2>
+          <p>{{ item.description }} This pick works especially well when you want something memorable without turning the day into a race.</p>
+          <p>VenueFlow leaves enough margin for the unexpected: an extra coffee, a longer conversation, or the view that keeps you there.</p>
+          <div class="tag-row">
+            @for (tag of item.tags; track tag) { <span>{{ tag }}</span> }
+          </div>
+        </article>
+      </div>
+      <aside class="booking-card">
+        <p>Plan this experience</p>
+        <div class="booking-price"><strong>{{ item.price === 0 ? 'Free' : '$' + item.price }}</strong><span>{{ item.price === 0 ? 'No reservation needed' : 'per guest' }}</span></div>
+        <dl>
+          <div><dt>Area</dt><dd>{{ item.area }}</dd></div>
+          <div><dt>Crowd level</dt><dd>{{ item.crowdLevel }}</dd></div>
+          <div><dt>Best next slot</dt><dd>{{ item.nextSlot }}</dd></div>
+        </dl>
+        <button
+          class="button button-primary planner-action"
+          type="button"
+          [class.is-added]="planner.isSelected(item.id)"
+          (click)="planner.toggleSelection(item.id)"
+        >{{ planner.isSelected(item.id) ? '✓ Added to your day' : '+ Add to your day' }}</button>
+        <a routerLink="/" fragment="planner">View your day <span aria-hidden="true">↗</span></a>
+        <small>This is a portfolio demo. No real booking is made.</small>
+      </aside>
+    </div>
+  </section>
+} @else {
+  <section class="detail-loading shell" aria-busy="true">
+    <span></span><span></span><span></span>
+  </section>
+}
